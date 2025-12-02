@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVault - Add Game</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+    <div class="logo-container">
+        <img src="images/logo.png" class="logo" alt="Logo">
+        <h1 class="header-title">GameVault</h1>
+    </div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="collection.html">My Collection</a>
+        <a href="add-game.html">Add Game</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+    <main>
+        <section class="add-game-section">
+            <h2>Add New Game</h2>
+            <p>Add a new game to your collection</p>
+            
+            <form id="addGameForm" class="game-form">
+                <div class="form-group">
+                    <label for="gameCover">Cover Image URL (Optional)</label>
+                    <input type="url" id="gameCover" name="cover" placeholder="https://image-link-here.jpg">
+                    <p style="font-size: 0.8rem; color: #888; margin-top: 5px;">Leave empty to auto-generate a cover.</p>
+                </div>
+                <div class="form-group">
+                    <label for="gameTitle">Game Title *</label>
+                    <input type="text" id="gameTitle" name="title" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gamePlatform">Platform *</label>
+                    <select id="gamePlatform" name="platform" required>
+                        <option value="">Select Platform</option>
+                        <option value="PC">PC</option>
+                        <option value="PlayStation">PlayStation</option>
+                        <option value="Xbox">Xbox</option>
+                        <option value="Nintendo Switch">Nintendo Switch</option>
+                        <option value="Mobile">Mobile</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gameLauncher">Launcher/Store</label>
+                    <select id="gameLauncher" name="launcher">
+                        <option value="">Select Launcher</option>
+                        <option value="Steam">Steam</option>
+                        <option value="Epic Games">Epic Games</option>
+                        <option value="Xbox App">Xbox App</option>
+                        <option value="PlayStation Store">PlayStation Store</option>
+                        <option value="Nintendo eShop">Nintendo eShop</option>
+                        <option value="GOG">GOG</option>
+                        <option value="Origin">Origin</option>
+                        <option value="Uplay">Uplay</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gameStatus">Status *</label>
+                    <select id="gameStatus" name="status" required>
+                        <option value="">Select Status</option>
+                        <option value="wishlist">Wishlist</option>
+                        <option value="backlog">Backlog</option>
+                        <option value="playing">Playing</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+                
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Add Game</button>
+                    <a href="collection.html" class="btn btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+      
+    <div class="footer-content">
+        <h3 style="margin: 0 0 15px 0; color: #00bfff; font-family: 'Orbitron', sans-serif;">Connect With Me</h3>
+        
+        <div class="social-links">
+            <a href="https://www.facebook.com/Gasaiiiiiii" target="_blank" class="social-btn">
+                <img src="images/facebookIcon.png" alt="FB">
+                <span>Facebook</span>
+            </a>
+
+            <a href="https://github.com/Gasai-tech" target="_blank" class="social-btn">
+                <img src="images/githubIcon.png" alt="GH">
+                <span>GitHub</span>
+            </a>
+
+            <a href="https://www.instagram.com/khentoooo/" target="_blank" class="social-btn">
+                <img src="images/instagramIcon.png" alt="IG">
+                <span>Instagram</span>
+            </a>
+        </div>
+        
+        <hr style="border-color: #333; margin: 20px 0; width: 50%;">
+        
+        <p>@ 2025 GameVault. Created by Gasaiiiiiii</p>
+    </div>
+</footer>
+    
+    <script src="main.js"></script>
+</body>
+</html>
